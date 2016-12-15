@@ -1,1 +1,2 @@
-Welcome to the fint-api wiki!
+#Resources
+Rest Api docs on anypoint.mulesoft.com
